@@ -175,6 +175,7 @@
 # The latest news from ruby-lang.org
 
 <!-- news starts -->
+* [Ruby 4.1.0-preview2 Released](https://www.ruby-lang.org/en/news/2026/12/08/ruby-4-1-0-preview2-released/) <br/> <sub>2026-12-08 00:00:00</sub>
 * [Ruby 4.0.10 Released](https://www.ruby-lang.org/en/news/2026/11/18/ruby-4-0-10-released/) <br/> <sub>2026-11-18 22:00:00</sub>
 * [Ruby 3.4.13 Released](https://www.ruby-lang.org/en/news/2026/11/18/ruby-3-4-13-released/) <br/> <sub>2026-11-18 22:00:00</sub>
 * [Ruby 3.3.14 Released](https://www.ruby-lang.org/en/news/2026/11/18/ruby-3-3-14-released/) <br/> <sub>2026-11-18 22:00:00</sub>
@@ -184,7 +185,6 @@
 * [Ruby 4.0.9 Released](https://www.ruby-lang.org/en/news/2026/10/23/ruby-4-0-9-released/) <br/> <sub>2026-10-23 03:11:22</sub>
 * [Regexp compilation fixes related to GitLab's CVE-2026-89078, CVE-2026-93577, CVE-2026-97229 and CVE-2026-110264](https://www.ruby-lang.org/en/news/2026/10/23/regexp-fixes-for-gitlab-cves/) <br/> <sub>2026-10-23 03:11:22</sub>
 * [Ruby 4.0.8 Released](https://www.ruby-lang.org/en/news/2026/10/22/ruby-4-0-8-released/) <br/> <sub>2026-10-22 06:54:51</sub>
-* [Ruby 4.1.0-preview1 Released](https://www.ruby-lang.org/en/news/2026/10/12/ruby-4-1-0-preview1-released/) <br/> <sub>2026-10-12 00:00:00</sub>
 <!-- news ends -->
 
 # Installation
